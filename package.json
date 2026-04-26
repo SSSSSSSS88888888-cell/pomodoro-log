@@ -1,0 +1,9 @@
+{
+  "name": "pomodoro-log",
+  "version": "1.0.0",
+  "description": "25/5の集中タイマーで、セッションを自動的に積み上げ記録。本日・累計・連続日数を可視化。",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
